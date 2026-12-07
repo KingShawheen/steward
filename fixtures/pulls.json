@@ -1,0 +1,24 @@
+[
+  {
+    "id": "pull-a",
+    "kind": "pull",
+    "number": 201,
+    "title": "Sample Pull Request A",
+    "body": "Synthetic sample. One-line wording fix in the sample README. The diff changes --warp to --launch. Not a real repository.",
+    "author": "sample-user-e",
+    "state": "open",
+    "draft": false,
+    "labels": ["sample", "docs"]
+  },
+  {
+    "id": "pull-b",
+    "kind": "pull",
+    "number": 202,
+    "title": "Sample Pull Request B",
+    "body": "Synthetic sample. Adds a sample color option to the sample CLI and updates the sample help text. The change is larger than a wording fix and still needs a review. Not a real repository.",
+    "author": "sample-user-f",
+    "state": "open",
+    "draft": true,
+    "labels": ["sample", "feature"]
+  }
+]

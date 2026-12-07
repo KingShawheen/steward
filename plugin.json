@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "steward",
+  "version": "0.1.0",
+  "description": "Weekly maintainer pass on a public synthetic fixture. Grok 4.7 classifies the pass. The result renders as an inline card. Writes stay off.",
+  "author": {
+    "name": "KingShawheen"
+  },
+  "repository": "https://github.com/KingShawheen/steward",
+  "license": "MIT",
+  "keywords": ["grok", "mcp", "maintainer", "fixture"]
+}

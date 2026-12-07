@@ -1,0 +1,42 @@
+[
+  {
+    "id": "issue-a",
+    "kind": "issue",
+    "number": 101,
+    "title": "Sample Issue A",
+    "body": "Synthetic sample. The sample README tells readers to pass --warp. The sample CLI only accepts --launch. This is not a real project and does not name a real person.",
+    "author": "sample-user-a",
+    "state": "open",
+    "labels": ["sample", "docs"]
+  },
+  {
+    "id": "issue-b",
+    "kind": "issue",
+    "number": 102,
+    "title": "Sample Issue B",
+    "body": "Synthetic sample. The sample parser throws when the input string is empty. A sample stack trace would point at parseSample(), which exists only in this fixture.",
+    "author": "sample-user-b",
+    "state": "open",
+    "labels": ["sample", "bug"]
+  },
+  {
+    "id": "issue-c",
+    "kind": "issue",
+    "number": 103,
+    "title": "Sample Issue C",
+    "body": "Synthetic sample question. Does the sample license header belong on the generated fixture files, or only on hand-written sample sources?",
+    "author": "sample-user-c",
+    "state": "open",
+    "labels": ["sample", "question"]
+  },
+  {
+    "id": "issue-d",
+    "kind": "issue",
+    "number": 104,
+    "title": "Sample Issue D",
+    "body": "Synthetic sample. This item has no steps, no version, and no expected result. It only says hello from the fixture and asks for an update.",
+    "author": "sample-user-d",
+    "state": "open",
+    "labels": ["sample", "stale"]
+  }
+]

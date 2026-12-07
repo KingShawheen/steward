@@ -1,0 +1,17 @@
+{
+  "name": "steward",
+  "version": "0.1.0",
+  "description": "Grok Bot maintainer-pass connector for a public synthetic fixture.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node src/server.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  }
+}
