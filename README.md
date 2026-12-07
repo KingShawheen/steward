@@ -10,7 +10,7 @@ The intended public repository is [github.com/KingShawheen/steward](https://gith
 
 1. Start the server from this folder: `npm install`, then `npm start`. It listens at `http://127.0.0.1:8787/mcp`.
 2. In Grok Bot, open **Connect apps**, then **Add a custom connector**.
-3. Choose **Remote HTTPS**. The temporary public connector URL is `https://discusses-feof-displayed-assurance.trycloudflare.com/mcp`. That address is a Cloudflare quick tunnel to the local fixture server. It stays up only while the tunnel terminal is open. `http://127.0.0.1:8787/mcp` is the same server on this machine.
+3. Choose **Remote HTTPS**. The temporary public connector URL is `https://adjustments-proceed-far-vice.trycloudflare.com/mcp`. That address is a Cloudflare quick tunnel on the cloud session, not the Mac. It stops when that session ends. `http://127.0.0.1:8787/mcp` is the local server on a machine where you run Steward yourself.
 4. Send: `Run the weekly maintainer pass on the bundled fixture.`
 5. Confirm the card `ui://steward/maintainer-pass` lists the fixture groups. With `XAI_API_KEY` set on the server, the card names model id `grok-4.7`. With no key, the pass still returns and says `classification unavailable`.
 6. A draft request inside the card is text only. It does not post, label, or close.
@@ -66,7 +66,7 @@ This repository is an Agent Plugin and a small MCP server, written so it can loa
 
 Grok Bot connects to `POST /mcp` with Streamable HTTP. A session starts with `initialize`, then the Bot calls the read tools. `list_fixture` and `read_item` stay on disk. `classify_pass` either labels the fixture with `grok-4.7` or returns the unread pass when classification is unavailable. The same pass is stored for the `ui://` resource. `propose_write` sends `elicitation/create` and does not perform a GitHub write.
 
-The public demo should keep classifying the committed fixture only and should keep the API key in the host environment. The current public connector is a Cloudflare quick tunnel, `https://discusses-feof-displayed-assurance.trycloudflare.com/mcp`, and it stays up only while the tunnel terminal is open.
+The public demo should keep classifying the committed fixture only and should keep the API key in the host environment. The current public connector is a Cloudflare quick tunnel on the cloud session, not the Mac: `https://adjustments-proceed-far-vice.trycloudflare.com/mcp`. It stops when that session ends.
 
 ## Troubleshooting
 
